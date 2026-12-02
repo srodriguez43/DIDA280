@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  background-color: white;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+  color: #2459a6;
+}
+
+header {
+  background-color: #eeeeee;
+}
+
+nav a {
+  color: #2459a6;
+  font-weight: bold;
+}
+
+.author {
+  color: #555555;
+  font-style: italic;
+}
+
+.poem-box {
+  background-color: #f8f8f8;
+}
+
+.poem-link {
+  background-color: #2459a6;
+  color: white;
+}
+
+.poem-link:hover,
+.poem-link:focus {
+  background-color: #193f77;
+  color: white;
+}
+
+footer {
+  color: #555555;
+}
