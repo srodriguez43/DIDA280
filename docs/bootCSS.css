@@ -1,38 +1,45 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
-  color: #222222;
+  color: black;
   background-color: white;
 }
 
 h1,
 h2,
-h3 {
+h3,
+h4,
+h5,
+h6 {
   font-family: Georgia, "Times New Roman", serif;
+  font-weight: bold;
+  font-style: normal;
 }
 
 h1 {
   color: #2459a6;
 }
 
-header {
+header,
+.poem-box {
   background-color: #eeeeee;
 }
 
-nav a {
+a,
+a:visited {
   color: #2459a6;
+}
+
+nav a {
   font-weight: bold;
 }
 
 .author {
-  color: #555555;
+  color: black;
   font-style: italic;
 }
 
-.poem-box {
-  background-color: #f8f8f8;
-}
-
-.poem-link {
+.poem-link,
+.poem-link:visited {
   background-color: #2459a6;
   color: white;
 }
@@ -44,5 +51,5 @@ nav a {
 }
 
 footer {
-  color: #555555;
+  color: black;
 }
